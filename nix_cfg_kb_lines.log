@@ -1,0 +1,15 @@
+{
+
+  services.xserver.xkb = {
+
+    layout = "us"; # Beispiel: US Layout
+    variant = "";  # z. B. "nodeadkeys"
+ 
+ #   options = "caps:escape,grp:alt_shift_toggle"; # Mehrere Optionen mit Komma trennen
+  
+  };
+
+  # Übernimmt das XKB-Layout und die Optionen auch für die TTY-Konsole
+  console.useXkbConfig = true;
+
+}
