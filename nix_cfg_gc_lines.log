@@ -1,7 +1,0 @@
-{
-  nix.gc = {
-    automatic = true;
-    dates = "weekly"; # Accepts systemd.time formats (e.g., "daily", "03:15")
-    options = "--delete-older-than 30d";
-  };
-}
