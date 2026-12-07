@@ -1,2 +1,2 @@
-# bc
-configs and installations
+# nixos
+nixos configs and installations
